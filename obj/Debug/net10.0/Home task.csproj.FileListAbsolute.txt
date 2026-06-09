@@ -1,0 +1,14 @@
+C:\Users\ghani\OneDrive\Desktop\Home task\bin\Debug\net10.0\Home task.exe
+C:\Users\ghani\OneDrive\Desktop\Home task\bin\Debug\net10.0\Home task.deps.json
+C:\Users\ghani\OneDrive\Desktop\Home task\bin\Debug\net10.0\Home task.runtimeconfig.json
+C:\Users\ghani\OneDrive\Desktop\Home task\bin\Debug\net10.0\Home task.dll
+C:\Users\ghani\OneDrive\Desktop\Home task\bin\Debug\net10.0\Home task.pdb
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.AssemblyInfoInputs.cache
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.AssemblyInfo.cs
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.csproj.CoreCompileInputs.cache
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.dll
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\refint\Home task.dll
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.pdb
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\Home task.genruntimeconfig.cache
+C:\Users\ghani\OneDrive\Desktop\Home task\obj\Debug\net10.0\ref\Home task.dll
